@@ -79,7 +79,7 @@ In the case of a repair the DAISY202 master from the archive will be
 placed inside ~/var/lib/mdr2/structured/:id:/~ with a suitable obi
 config file.
 
-When fetching the master from the archive which is a tar file a
+When fetching the master (which is a tar file) from the archive, a
 temporary directory ~/var/lib/mdr2/structured/:id:_repair/~ is created
 to hold the intermediate data such as the tar file and the unpacked
 archive. After the relevant files have been moved to
