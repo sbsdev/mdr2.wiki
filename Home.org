@@ -1,0 +1,7 @@
+Mdr2 is a Production Management Tool for [[http://www.daisy.org/daisypedia/daisy-digital-talking-book][DAISY Talking Books]].
+
+- [[Overview]]
+- [[Workflow]]
+- [[Interfaces]]
+- [[Directories]]
+- [[DB Model]]
