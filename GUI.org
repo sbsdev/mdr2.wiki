@@ -1,0 +1,12 @@
+Via the web interface the user has the following possibilities
+
+- Get an overview of all the currently open productions
+- Import new productions for commercial audio books
+- Structuring of a production
+- Indicate the completion of a recording for a production. This will
+  start the encoding and in some cases the archiving process.
+- Cataloging of productions, i.e. assigning of library signatures to productions
+- Repairing of a production
+- Overview of all archived productions by year and by year-month
+
+
