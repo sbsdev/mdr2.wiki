@@ -1,1 +1,1 @@
-See https://github.com/sbsdev/mdr2/blob/master/db/mdr2.sql
+See [[https://github.com/sbsdev/mdr2/blob/master/db/mdr2.sql]]
