@@ -9,7 +9,7 @@ mdr2 knows the following roles:
            of a production.
 - ~catalog~ :: Library staff. Can assign library signatures to encoded
              productions.
-- ~etext~ :: Etext staff. Can upload a structure for a prodution as long
+- ~etext~ :: Etext staff. Can upload a structure for a production as long
            as it hasn't been marked as recorded.
 - ~it~ :: IT Administrator. Has access to all functionality including
         deletion of productions.
