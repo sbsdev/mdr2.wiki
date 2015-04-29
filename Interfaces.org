@@ -19,7 +19,7 @@ mdr2 interfaces with a number of external systems as outlined in [[Overview]].
 * Library
 Commercial audio books are not managed in ABACUS, so their production
 is initiated via a meta data import from the library system via some
-very peculiar XML format.
+[[https://github.com/sbsdev/mdr2/blob/master/resources/schema/vubis_export.rnc][very peculiar XML format]].
 
 * Obi
 [[http://www.daisy.org/project/obi][Obi]] is a DAISY production tool. Initial meta data for the recording
