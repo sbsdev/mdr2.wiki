@@ -1,4 +1,4 @@
-Mdr2 interfaces with a number of external systems as outlined above.
+mdr2 interfaces with a number of external systems as outlined in [[Overview]].
 
 * ABACUS
 - New productions :: are initiated in ABACUS. They are then dumped as
