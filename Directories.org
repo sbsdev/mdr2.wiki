@@ -19,9 +19,9 @@ default locations.
 - [[#iso][Iso]]
 - [[#repair][Repair]]
 - [[#manual-multi-volume-split][Manual multi-volume split]]
-- [[#-var-spool-abacus][/var/spool/abacus]]
-- [[#-var-spool-agadir][/var/spool/agadir]]
-- [[#-var-spool-mdr2][/var/spool/mdr2]]
+- [[#varspoolabacus][/var/spool/abacus]]
+- [[#varspoolagadir][/var/spool/agadir]]
+- [[#varspoolmdr2][/var/spool/mdr2]]
 
 * Structured
 When a production has been structured you have two files: 
