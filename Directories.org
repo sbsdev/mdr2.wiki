@@ -7,20 +7,42 @@ obi happens inside the recording directory and the export is stored in
 the recorded directory. After a production has been archived all these
 directories and artifacts will be removed from the file system.
 
+Most of these [[https://github.com/sbsdev/sbs-infrastructure/blob/master/host_vars/madras2][paths can be configured]] of course, below are just the
+default locations.
+
 * /var/spool/abacus
 Outgoing files to ABACUS
 
-Traditionaly these files have been copied with a cron job. We could
+Traditionally these files have been copied with a cron job. We could
 also just mount the directory.
 
 ** Mount point
-Not mounted. Instead files are transfered probably via scp.
+Not mounted. Instead files are transferred probably via scp.
 
 * /var/spool/agadir
 When archiving files they need to be placed in a specific directory.
 
-** Mount point
-~/var/spool/agadir~
+** Books
+Productions of production type ~book~ are placed inside
+~/var/spool/agadir/books~ for archiving.
+
+*** Mount point
+~/var/spool/agadir/books~. Refer to the [[https://github.com/sbsdev/sbs-infrastructure/blob/master/roles/madras2/tasks/main.yml#L54][install script]] to see where
+these directories are exactly mounted from.
+
+** Periodicals
+Productions of production type ~periodical~ are placed inside
+~/var/spool/agadir/periodicals~ for archiving.
+
+*** Mount point
+~/var/spool/agadir/periodicals~
+
+** Other
+Productions of production type ~other~ are placed inside
+~/var/spool/agadir/other~ for archiving.
+
+*** Mount point
+~/var/spool/agadir/other~
 
 * Structured
 When a production has been structured you have two files: 
@@ -100,10 +122,10 @@ This directory needs to be visible on a windows machine.
 
 * /var/spool/mdr2
 This directory no longer exists. Incoming requests from ABACUS are no
-longer handled via file copy but are now handled via HTTP post.
+longer handled via file copy but are now handled via HTTP POST.
 
 ** Mount point
-Not mounted. Instead files are transfered probably via HTTP post.
+Not mounted. Instead files are transferred via HTTP POST.
 
 #+BEGIN_SRC shell
 $ curl -i -F "f=@SN1_foo.xml" http://madras2/abacus/new
