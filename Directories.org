@@ -11,6 +11,7 @@ directories and artifacts will be removed from the file system.
 Most of these [[https://github.com/sbsdev/sbs-infrastructure/blob/master/host_vars/madras2][paths can be configured]] of course, below are just the
 default locations.
 
+* Table of contents
 - [[#structured][Structured]]
 - [[#recording][Recording]]
 - [[#recorded][Recorded]]
