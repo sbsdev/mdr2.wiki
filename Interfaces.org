@@ -1,5 +1,7 @@
 mdr2 interfaces with a number of external systems as outlined in [[Overview]].
 
+[[_TOC_]]
+
 * ABACUS
 - New productions :: are initiated in ABACUS. They are then dumped as
      [[https://github.com/sbsdev/mdr2/blob/master/resources/schema/open_production.rnc][an XML file]] in a spool dir on the machine where ABACUS is

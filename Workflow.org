@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 * Open a production
 ** Via ABACUS
 Books, periodicals and other productions are created from ABACUS,
