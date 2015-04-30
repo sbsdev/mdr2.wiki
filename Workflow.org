@@ -1,4 +1,12 @@
-[[_TOC_]]
+* Table of contents
+- [[#open-a-production][Open a production]]
+- [[#structuring][Structuring]]
+- [[#recording][Recording]]
+- [[#completion-of-recording][Completion of recording]]
+- [[#splitting][Splitting]]
+- [[#cataloging][Cataloging]]
+- [[#archiving][Archiving]]
+- [[#repair][Repair]]
 
 * Open a production
 ** Via ABACUS
