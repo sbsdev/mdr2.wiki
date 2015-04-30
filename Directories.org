@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 * Overview
 For a production directories are created to hold data that is needed
@@ -11,6 +10,17 @@ directories and artifacts will be removed from the file system.
 
 Most of these [[https://github.com/sbsdev/sbs-infrastructure/blob/master/host_vars/madras2][paths can be configured]] of course, below are just the
 default locations.
+
+- [[#structured][Structured]]
+- [[#recording][Recording]]
+- [[#recorded][Recorded]]
+- [[#encoded][Encoded]]
+- [[#iso][Iso]]
+- [[#repair][Repair]]
+- [[#manual-multi-volume-split][Manual multi-volume split]]
+- [[#-var-spool-abacus][/var/spool/abacus]]
+- [[#-var-spool-agadir][/var/spool/agadir]]
+- [[#-var-spool-mdr2][/var/spool/mdr2]]
 
 * Structured
 When a production has been structured you have two files: 
