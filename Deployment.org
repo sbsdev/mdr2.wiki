@@ -27,18 +27,23 @@ machine after office hours (periodicals immediately), so a weekday
 morning is usually best. The actual timing is defined by the cron
 job on the ABACUS machine, not in mdr2.
 
-Make sure nothing is pending:
+Make sure nothing is pending. The API lists productions by state
+without a login:
 
-#+BEGIN_SRC sql
-SELECT id, state FROM production
-WHERE state IN ('recorded', 'split', 'cataloged', 'repairing');
+#+BEGIN_SRC shell
+for s in recorded split cataloged repairing; do
+  echo "$s: $(curl -s "http://madras2/api/productions?state=$s")"
+done
 #+END_SRC
+
+Every state should return ~[]~. Repairs that are queued but not yet
+started cannot be seen this way, as the production stays ~archived~.
 
 If this returns rows, wait until they are processed. Ask the studio
 not to start repairs during the deploy.
 
 ** After the deploy
-Run the query again. If a production got stuck, re-queue it via the
+Run the check again. If a production got stuck, re-queue it via the
 nREPL (port 7000 on the server):
 
 #+BEGIN_SRC clojure
