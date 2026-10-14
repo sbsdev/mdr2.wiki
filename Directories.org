@@ -102,11 +102,13 @@ This directory needs to be visible on a windows machine.
 * /var/spool/abacus
 Outgoing files to ABACUS
 
-Traditionally these files have been copied with a cron job. We could
-also just mount the directory.
+Status updates for ABACUS (~Ax_<product_number>.xml~) are written
+here. A cron job on the ABACUS machine pulls them with rsync into
+~/opt/abacus/share/abac/out/Import/~ and removes them from this
+directory (see [[https://github.com/sbsdev/mdr2/blob/master/misc/madras2_pull_status.sh][madras2_pull_status.sh]]).
 
 ** Mount point
-Not mounted. Instead files are transferred probably via scp.
+Not mounted. Instead files are pulled via rsync.
 
 * /var/spool/agadir
 When archiving files they need to be placed in a specific directory.
@@ -141,10 +143,12 @@ longer handled via file copy but are now handled via HTTP POST.
 Not mounted. Instead files are transferred via HTTP POST.
 
 #+BEGIN_SRC shell
-$ curl -i -F "f=@SN1_foo.xml" http://madras2/abacus/new
-$ curl -i -F "f=@SN1_foo.xml" http://madras2/abacus/recorded
-$ curl -i -F "f=@SNStatus.xml" http://madras2/abacus/status
-$ curl -i -F "f=@SNMeta.xml" http://madras2/abacus/metadata
+$ curl -i -F "file=@SN1_foo.xml" http://madras2/api/abacus/new
+$ curl -i -F "file=@SN3_foo.xml" http://madras2/api/abacus/recorded
+$ curl -i -F "file=@SNStatus_foo.xml" http://madras2/api/abacus/status
+$ curl -i -F "file=@SNMeta_foo.xml" http://madras2/api/abacus/metadata
 #+END_SRC
 
-Make sure return code is 200 or 201.
+~new~ returns 201 (Created), the others return 204 (No Content). See
+[[https://github.com/sbsdev/mdr2/blob/master/misc/madras2_push.sh][madras2_push.sh]] for the script that pushes the files from the
+ABACUS machine.
