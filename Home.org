@@ -7,3 +7,4 @@ mdr2 is a Production Management Tool for [[http://www.daisy.org/daisypedia/daisy
 - [[User Roles]]
 - [[DB Model]]
 - [[GUI]]
+- [[Deployment]]
